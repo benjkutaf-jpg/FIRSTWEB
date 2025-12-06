@@ -1,0 +1,298 @@
+  @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Stack+Sans+Text:wght@200..700&display=swap');
+/* global styling */
+/* 
+Primary: #A8DADC (Cool aqua)
+Secondary: #457B9D (Slate blue)
+Background: #F1FAEE (Soft mint)
+Text: #333333 (Charcoal gray)
+Accent: #1D3557 (Deep navy)
+*/
+
+/* Navigation page */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.navbar{
+    width: 100%;
+    background: #2182e2;
+    padding: 12px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+.logo span{
+    color: rgb(6, 6, 107);
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+.nav-links li a{
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.nav-links li a :hover
+.nav-links .active {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html{ 
+    font-family: "Stack Sans Text", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-size: 18px;
+}
+a{
+    text-decoration: none;
+    color: white
+}
+/* creating a nav bar using the display flex properties */
+.nav_grandpa{
+    background-color: rgb(76, 50, 190);
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    
+}
+.nav_parent{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    width: 86%;
+    margin: auto;
+    padding: 0.3rem 0rem;
+    color: white;
+}
+.nav_parent ol{
+    display: flex;
+    list-style: none;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 26rem;
+    justify-content: space-between;
+    flex: 1 1 26rem;
+}
+.nav_parent h2{
+    flex: 2 1 30rem;
+}
+.nav_parent span{
+    color: blue
+
+}
+.nav_parent i {
+    color: white;
+}
+.active {
+    background-color: blueviolet;
+}
+
+/* css my main page */
+.landparent{
+    color: white;
+    background:  hsl(250, 77%, 14%);
+}
+
+.landchild{
+     min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    width: 86%;
+    margin: auto;
+    padding-top: 4rem;
+    position: relative;
+    padding-right: 4rem;
+    padding-bottom: 6rem;
+
+}
+.landchild img{
+height: 450px;
+z-index: 5;
+position: absolute;
+left: 55%;
+}
+
+.landtext{
+    padding-top: 2rem;
+    width: 40%;
+}
+.landtext h2{
+    font-size: 55px;
+}
+.landtext p{
+    font-size: 13px;
+    padding: 0.8rem 0rem 1rem 0rem;
+}
+.landtext span{
+    color: blue
+    
+}
+.landtext button{
+    font-size: 12px;
+    padding: 0.5rem 1rem;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    border-radius: 10px;
+}
+
+/*Creating a footer to the main*/
+.footer_container{
+ background-color: rgb(3, 13, 66);
+ color: white;
+ box-shadow: -1px -1px 1px rgba(255, 255, 255, 0.199);
+ padding: 1.5rem 0rem;
+}
+.footer_child{
+    width: 86%;
+    margin: auto;
+    min-height: 40vh;
+}
+.footer_box1{
+    display: flex;
+    height: 200%;
+    justify-content: space-between;
+}
+.half1 h2{
+    font-size: 30px;
+    span{
+        color: #007BFF;
+    }
+}
+.half1 p{
+    font-size: 12px;
+    padding: 1.5rem 0rem 2rem 0rem ;
+    line-height: 15px;
+}
+.half1{
+    width: 45%;
+}
+.half2{
+    width: 200px;
+    li{
+        list-style: none;
+        padding: 0.4rem 0rem;
+    }
+}
+.menu{
+    list-style: none;
+    gap: 20px;
+}
+.menu li{
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+.small_circle{
+    background-color: #007BFF;
+    padding: 5px;
+    border-radius: 100%;
+}
+.line{
+    border: none;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.402);
+}
+.footer_box2{
+    display: flex;
+    justify-content: space-between;
+     padding: 1rem 0rem;
+    p{
+        font-size: 12px;
+       
+    }
+}
+.gam{
+    display: flex;
+    width: 200px;
+    justify-content: space-between;
+    p{
+        text-decoration: underline;
+    }
+}
+
+/* Mobile - Small screen */
+@media (max-width: 768px) {
+    .navbar{
+        padding: 12px 20px;
+    }
+    .nav-links{
+        display: none;
+    }
+    .landchild{
+        flex-direction: column;
+        text-align: center;
+        padding-right: 0;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+        height: auto;
+    }
+    .landtext{
+        width: 100%;
+        padding: 0 15px;
+    }
+    .landtext h2{
+        font-size: 32px;
+        line-height: 36px;
+    }
+    .landtext p{
+        font-size: 14px;
+        line-height: 20px;
+        padding: 1rem 0;
+        width: 100%;
+    }
+    .landtext button{
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+    .landchild img{
+        position: static;
+        width: 70%;
+        max-width: 260px;
+        margin: 20px auto 0;
+        display: block;
+        height: auto;
+    }
+    .footer_box1{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    .half1,
+    .half2,
+    .menu{
+        width: 100%;
+    }
+    .menu li{
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .footer_box2{
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    .gam{
+        justify-content: center;
+        gap: 20px;
+    }
+}

@@ -1,0 +1,90 @@
+
+/* BOX  */
+.out_container{
+    width: 100vw;
+    height: 100vh;
+    background: rgb(167, 36, 167);
+    padding: 20px;
+    border-radius: 10px;
+}
+.inner_container{
+    width: 90vw;
+    height: 90vh;
+    background: rgb(238, 238, 177);
+    padding: 10px 40px 50px;
+    margin-right: 5px;
+}
+
+/* NAVIGATION */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid black;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 80px;
+}
+nav ul li{
+    cursor: pointer;
+}
+.logo{
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-right: 5px;
+}
+
+/* MAIN PAGE */
+.content{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    padding: 20px;
+    padding-right: 12px;
+}
+.left{
+    width: 45%;
+}
+.left h2{
+    margin: 0;
+    font-size: 30px;
+    
+}
+.left h1{
+    margin: 10px 0;
+    font-size: 60px;
+    font-weight: 900;
+    color: #6a0dad;
+    background-color: yellow;
+    width: 50%;
+    padding: 5px;
+    border-radius: 5px;
+}
+form input{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form button{
+    width: 100%;
+    padding: 12px;
+    background: #7e1db3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.siting{
+    height: 200px;
+    z-index: 5;
+    position: absolute;
+    left: 55%;
+    margin-top: -150px;
+}
